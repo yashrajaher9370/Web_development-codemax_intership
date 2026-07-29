@@ -1,0 +1,7 @@
+var http=require("http");
+const server=http.createServer((request,response)=>{
+
+    response.write("Welcome to Web Developments");
+    response.end();
+
+});server.listen(3000);
